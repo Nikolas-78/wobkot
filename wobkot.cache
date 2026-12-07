@@ -1,6 +1,7 @@
 CACHE MANIFEST 
 # wobkot
 
+cache.html
 index.html
 src/kernel.js
 src/main.js
