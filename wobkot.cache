@@ -12,6 +12,7 @@ src/ps5/relapse.js
 src/ps5/impl.js
 src/ps5/elfldr.elf
 src/ps5/kexp.bin
+srs/ps5/payload.elf
 
 NETWORK:
 *
